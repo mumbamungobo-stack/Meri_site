@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour toi ❤️</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
+<body>
+
+<audio id="music" src="assets/music.mp3" loop></audio>
+<audio id="clickSound" src="assets/click.mp3"></audio>
+
+<div id="bg"></div>
+
+<!-- 10 Pages avec transitions cinématiques -->
+<div class="page active" id="page1">
+  <h1 class="fade">Bienvenue sur ce mini-site…</h1>
+  <p>Chaque ligne de code ici est pensée pour toi, Meri.<br>Chaque balise HTML, chaque style CSS, chaque script JavaScript contient un peu de ce que je ressens pour toi.<br>Ce n’est pas juste un site, c’est ma manière de te dire encore une fois : je t’aime.</p>
+  <button onclick="nextPage(2)">Commencer ❤️</button>
+</div>
+
+<div class="page" id="page2">
+  <p>Depuis la première fois, mon cœur n’a jamais cessé de penser à toi.<br>Chaque jour, chaque instant, tu es là, présente dans mes pensées, dans mes rêves.<br>Même si j’ai déjà dit “je t’aime”, je dois le redire, car mes sentiments grandissent encore et encore.</p>
+  <button onclick="nextPage(3)">Suite...</button>
+</div>
+
+<div class="page" id="page3">
+  <div class="heart3d"></div>
+  <p>Pourquoi toi ? Pourquoi mon cœur revient toujours vers toi ?<br>C’est simple : tu es celle qui illumine mes journées, celle pour qui mon cœur choisit toujours… sans hésitation.<br>Et cette fois, je veux te le montrer autrement, à travers quelque chose que j’ai créé pour toi.</p>
+  <button onclick="nextPage(4)">Continue...</button>
+</div>
+
+<div class="page" id="page4">
+  <p>J’ai mis mes compétences et mon temps pour construire ce site pour toi.<br>Chaque animation, chaque mot, chaque page est une preuve de mon amour.<br>Je veux que tu voies que ce que je ressens pour toi n’est pas que des paroles, mais aussi des gestes.</p>
+  <button onclick="nextPage(5)">Suite...</button>
+</div>
+
+<div class="page" id="page5">
+  <p>Je t’aime, Meri… d’une manière profonde et sincère, que je ne peux pas toujours expliquer avec des mots.<br>Ce n’est pas parfait, ce n’est pas calculé… c’est juste vrai.<br>Et je veux continuer à te le prouver, chaque jour, à chaque instant.</p>
+  <button onclick="nextPage(6)">Continue...</button>
+</div>
+
+<div class="page" id="page6">
+  <p>Je me projette avec toi, Meri.<br>Je nous vois rire ensemble, partager des moments simples et des instants mémorables.<br>Je nous vois construire quelque chose de beau et vrai, côte à côte.</p>
+  <button onclick="nextPage(7)">Suite...</button>
+</div>
+
+<div class="page" id="page7">
+  <p>Je veux te chérir, te respecter, te soutenir dans tout ce que tu es.<br>Je veux être celui sur qui tu peux compter, celui qui ne te lâchera jamais, peu importe les circonstances.<br>Cette fois, je veux que tu le saches, que ce soit clair et réel.</p>
+  <button onclick="nextPage(8)">Suite...</button>
+</div>
+
+<div class="page" id="page8">
+  <p>Je ne te demande pas une réponse immédiate, ni une promesse précipitée.<br>Je te demande simplement une chance.<br>Une chance de te montrer, avec mes actions et pas seulement mes mots, que tu es la seule pour moi.</p>
+  <button onclick="nextPage(9)">Suite...</button>
+</div>
+
+<div class="page" id="page9">
+  <p>Ce site est plus qu’une déclaration.<br>C’est le symbole de ce que je ressens pour toi, une preuve que mes sentiments sont constants et sincères.<br>J’ai décidé de “verrouiller” ce site, de le rendre immuable, pour que chaque mot reste figé ici, tel que je désire que notre amour reste éternel.<br>Comme ce site, je veux que notre amour résiste au temps, aux vents et aux tempêtes, qu’il reste gravé et inviolable, exactement comme je ressens pour toi, Meri.</p>
+  <button onclick="nextPage(10)">Dernière page 🔒</button>
+</div>
+
+<div class="page" id="page10">
+  <p class="locked">Alors Meri… sache que je t’aime, profondément et sincèrement.<br>Tu es la seule avec qui je veux être et finir ma vie.</p>
+  <pre class="ascii-heart">
+   ♥♥♥♥♥♥♥♥♥♥
+   JE T’AIME
+   ♥♥♥♥♥♥♥♥♥♥
+  </pre>
+  <p>Il y a tellement de manières que je peux utiliser pour te montrer à quel point je t’aime, mais j’ai choisi cette manière informatique parce qu’elle me définit le plus et parce que c’est mon domaine. Je t’aime Meri… ❤️</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
